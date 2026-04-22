@@ -71,7 +71,7 @@ export default function Contact() {
                 <span style={{ color: "var(--cyan)" }}>cat contact.txt</span>
               </p>
               <p style={{ color: "var(--text)" }}>
-                Open to freelance pen-testing engagements, security consulting, collaboration on open-source tools, and full-time red team / SOC roles.
+                Open to freelance red team engagements, security consulting, collaboration on open-source tools, and full-time red team roles. Also available for cybersecurity instruction and training.
               </p>
             </div>
 

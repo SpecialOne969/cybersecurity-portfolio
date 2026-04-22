@@ -45,16 +45,15 @@ export default function About() {
             <div className="space-y-4 text-sm leading-7" style={{ color: "var(--text)" }}>
               <p>
                 I'm a cybersecurity professional specializing in{" "}
-                <span style={{ color: "var(--green)" }}>offensive security</span>,{" "}
-                <span style={{ color: "var(--green)" }}>vulnerability research</span>, and{" "}
-                <span style={{ color: "var(--green)" }}>threat hunting</span>. My work sits at the intersection of red team operations and defensive intelligence.
+                <span style={{ color: "var(--green)" }}>offensive security</span> and{" "}
+                <span style={{ color: "var(--green)" }}>red team operations</span>. I focus exclusively on adversary simulation, attack path exploitation, and exposing real-world weaknesses before the bad guys do.
               </p>
               <p>
                 From <span style={{ color: "var(--cyan)" }}>network penetration testing</span> and{" "}
-                <span style={{ color: "var(--cyan)" }}>malware reverse engineering</span> to building automated security tools, I approach every challenge with the mindset of both an attacker and a defender.
+                <span style={{ color: "var(--cyan)" }}>social engineering</span> to building custom offensive tools, I approach every engagement with an attacker's mindset and a professional's discipline.
               </p>
               <p>
-                Passionate about CTF competitions, bug bounty hunting, and contributing to the open-source security community. Always learning, always breaking things — responsibly.
+                Beyond the field, I'm a <span style={{ color: "var(--green)" }}>cybersecurity instructor</span> — breaking down complex offensive concepts and equipping the next generation of security professionals with practical, hands-on skills.
               </p>
             </div>
 

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ChevronDown } from "lucide-react";
 
-const badges = ["Penetration Testing","Threat Intelligence","Malware Analysis","Red Team","OSINT","Forensics","Bug Bounty","Exploit Dev"];
+const badges = ["Penetration Testing","Threat Intelligence","Malware Analysis","Red Team","OSINT","Forensics","Bug Bounty","Exploit Dev","Instructor"];
 
 const lines = [
   { prompt: "root@kali:~$", cmd: "whoami", delay: 300 },

@@ -12,12 +12,12 @@ export const skills = [
   {
     icon: "🔧",
     title: "Tools & Frameworks",
-    items: ["Metasploit","Burp Suite","Nmap / Masscan","Wireshark","Ghidra / IDA Pro","Volatility","CobaltStrike","YARA"],
+    items: ["Metasploit","Burp Suite","Nmap / Masscan","Wireshark","Hashcat","Netcat","John the Ripper","BeEF","Social Engineering Toolkit (SET)"],
   },
   {
     icon: "💻",
     title: "Languages & Scripting",
-    items: ["Python","Bash / Shell","PowerShell","C / C++","Assembly (x86/64)","JavaScript","SQL","Go"],
+    items: ["Python","Bash / Shell","PowerShell","JavaScript","SQL"],
   },
   {
     icon: "🌐",
@@ -27,7 +27,7 @@ export const skills = [
   {
     icon: "☁",
     title: "Cloud & Platform",
-    items: ["AWS Security","Docker / K8s","Linux (Kali/Parrot)","Windows AD","Azure Sentinel","GCP IAM","Terraform","CI/CD Security"],
+    items: ["Docker / K8s","Linux (Kali/Parrot)","Windows AD"],
   },
 ];
 
@@ -42,26 +42,26 @@ export const projects = [
     tech: ["Go","Python","TLS","Docker"],
     github: "https://github.com/specialone969",
   },
-  {
-    id: 2,
-    level: "advanced",
-    type: "Malware",
-    title: "Automated Malware Analysis Sandbox",
-    desc: "Developed an isolated dynamic analysis environment using Docker + QEMU with network simulation. Auto-generates behavioral reports including API call traces, network IOCs, registry changes, and YARA rule suggestions.",
-    highlights: ["🔬 Dynamic Analysis","📊 IOC Extraction","🎯 YARA Rules"],
-    tech: ["Python","QEMU","Docker","YARA"],
-    github: "https://github.com/specialone969",
-  },
-  {
-    id: 3,
-    level: "advanced",
-    type: "Exploit Dev",
-    title: "Kernel-Level Rootkit & Detector",
-    desc: "Researched and implemented a Linux kernel module rootkit with process hiding, file cloaking, and network port concealment. Alongside it, developed a companion detection tool using memory forensics to identify rootkit signatures.",
-    highlights: ["🐧 Linux Kernel","🕵 Process Hiding","🔍 Memory Forensics"],
-    tech: ["C","Assembly","Volatility","Linux"],
-    github: "https://github.com/specialone969",
-  },
+  // {
+  //   id: 2,
+  //   level: "advanced",
+  //   type: "Malware",
+  //   title: "Automated Malware Analysis Sandbox",
+  //   desc: "Developed an isolated dynamic analysis environment using Docker + QEMU with network simulation. Auto-generates behavioral reports including API call traces, network IOCs, registry changes, and YARA rule suggestions.",
+  //   highlights: ["🔬 Dynamic Analysis","📊 IOC Extraction","🎯 YARA Rules"],
+  //   tech: ["Python","QEMU","Docker","YARA"],
+  //   github: "https://github.com/specialone969",
+  // },
+  // {
+  //   id: 3,
+  //   level: "advanced",
+  //   type: "Exploit Dev",
+  //   title: "Kernel-Level Rootkit & Detector",
+  //   desc: "Researched and implemented a Linux kernel module rootkit with process hiding, file cloaking, and network port concealment. Alongside it, developed a companion detection tool using memory forensics to identify rootkit signatures.",
+  //   highlights: ["🐧 Linux Kernel","🕵 Process Hiding","🔍 Memory Forensics"],
+  //   tech: ["C","Assembly","Volatility","Linux"],
+  //   github: "https://github.com/specialone969",
+  // },
   {
     id: 4,
     level: "advanced",
@@ -82,16 +82,16 @@ export const projects = [
     tech: ["PowerShell","Mimikatz","BloodHound","Windows Server"],
     github: "https://github.com/specialone969",
   },
-  {
-    id: 6,
-    level: "advanced",
-    type: "Threat Intel",
-    title: "Automated Threat Intelligence Platform",
-    desc: "Aggregates IOCs from 20+ open-source threat feeds (AbuseIPDB, AlienVault OTX, Shodan) with automated enrichment, deduplication, and correlation. Exports STIX/TAXII formatted intelligence and integrates with SIEM platforms.",
-    highlights: ["📡 20+ Feed Sources","🔗 STIX/TAXII","⚡ Auto-Enrichment"],
-    tech: ["Python","Redis","FastAPI","MISP"],
-    github: "https://github.com/specialone969",
-  },
+  // {
+  //   id: 6,
+  //   level: "advanced",
+  //   type: "Threat Intel",
+  //   title: "Automated Threat Intelligence Platform",
+  //   desc: "Aggregates IOCs from 20+ open-source threat feeds (AbuseIPDB, AlienVault OTX, Shodan) with automated enrichment, deduplication, and correlation. Exports STIX/TAXII formatted intelligence and integrates with SIEM platforms.",
+  //   highlights: ["📡 20+ Feed Sources","🔗 STIX/TAXII","⚡ Auto-Enrichment"],
+  //   tech: ["Python","Redis","FastAPI","MISP"],
+  //   github: "https://github.com/specialone969",
+  // },
   {
     id: 7,
     level: "intermediate",
@@ -155,17 +155,21 @@ export const projects = [
 ];
 
 export const certs = [
-  { icon: "⚡", name: "CEH" },
-  { icon: "🔐", name: "CompTIA Sec+" },
-  { icon: "🎯", name: "eJPT" },
-  { icon: "🛡", name: "TryHackMe Top 1%" },
+  { icon: "🔓", name: "APIsec Certified Practitioner" },
+  { icon: "🎓", name: "Certified Cybersecurity Educator Professional (CCEP)" },
+  { icon: "🗡", name: "Certified Red Team Analyst (in-view)" },
+  { icon: "🧪", name: "TryHackMe: Junior Penetration Tester" },
+  { icon: "🔵", name: "Microsoft Security Operations Analyst" },
+  { icon: "🌐", name: "Cisco Cybersecurity Essentials" },
+  { icon: "🖥", name: "Cisco Endpoint Security" },
+  { icon: "🕵", name: "Cisco Ethical Hacker" },
 ];
 
 export const stats = [
   { num: "15+", label: "Projects" },
-  { num: "50+", label: "CTF Solves" },
+  { num: "10+", label: "CTF Solves" },
   { num: "10+", label: "CVEs Researched" },
-  { num: "3+",  label: "Yrs Experience" },
+  { num: "5+",  label: "Yrs Experience" },
 ];
 
 export const social = {
