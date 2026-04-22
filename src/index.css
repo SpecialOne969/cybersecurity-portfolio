@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --green: #00ff88;
+    --cyan: #00d4ff;
+    --bg: #080b0f;
+    --bg2: #0d1117;
+    --bg3: #131920;
+    --border: rgba(0, 255, 136, 0.15);
+    --text: #c9d1d9;
+    --text-dim: #6e7681;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    overflow-x: hidden;
+    margin: 0;
+  }
+
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--green); border-radius: 2px; }
+  ::selection { background: rgba(0,255,136,0.25); color: #fff; }
+
+  #root { min-height: 100vh; }
+}
+
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+@keyframes scan { 0%{top:0} 100%{top:100%} }
+@keyframes fadeUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+@keyframes typing { from{width:0} to{width:100%} }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+@keyframes pulse-border { 0%,100%{border-color:rgba(0,255,136,0.15)} 50%{border-color:rgba(0,255,136,0.5)} }
+@keyframes slideDown { from{opacity:0;transform:translateY(-10px)} to{opacity:1;transform:translateY(0)} }
+
+.cursor-blink { animation: blink 1s step-end infinite; }
+.scan-line {
+  position: absolute; left:0; right:0; height:2px;
+  background: linear-gradient(90deg,transparent,var(--green),transparent);
+  animation: scan 3s linear infinite; opacity:0.5;
+}
+.glow-green  { text-shadow: 0 0 10px var(--green), 0 0 20px var(--green); }
+.box-glow    { box-shadow: 0 0 20px rgba(0,255,136,0.15), 0 0 40px rgba(0,255,136,0.05); }
+.fade-up     { animation: fadeUp 0.6s ease forwards; }
+.float-anim  { animation: float 4s ease-in-out infinite; }
+
+.gradient-text {
+  background: linear-gradient(135deg,var(--green) 0%,var(--cyan) 100%);
+  -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+}
+
+.form-input:focus, .form-textarea:focus {
+  outline:none; border-color:var(--green);
+  box-shadow:0 0 0 2px rgba(0,255,136,0.15);
+}
+
+#matrix-canvas {
+  position:fixed; top:0; left:0; width:100%; height:100%;
+  pointer-events:none; z-index:0; opacity:0.04;
+}
